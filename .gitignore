@@ -1,0 +1,10 @@
+# VENVs
+venv/
+env/
+ENV/
+# Python files
+__pycache__/
+*.pyc
+.env
+# AWS files
+.aws/
